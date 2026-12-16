@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://w3.org">
+  <id>---</id>
+  <title>---</title>
+  <updated>---</updated>
+  <author>
+    <name>---</name>
+  </author>
+  <entry>
+    <id>---</id>
+    <title>---</title>
+    <updated>---</updated>
+    <link href="---"/>
+    <published>---</published>
+    <summary>---</summary>
+    <content type="html">---</content>
+  </entry>
+</feed>
