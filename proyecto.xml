@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="---">
+ <id>---</id>
+ <title>---</title>
+ <updated>---</updated>
+ <author>
+ <name>---</name>
+ </author>
+ <subtitle>---</subtitle>
+ <link href="---" rel="alternate" type="text/html"/>
+ <link href="---" rel="self" type="application/atom+xml"/>
+</feed>
